@@ -364,7 +364,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       privacy: "Ochrana osobních údajů",
       rights: "Všechna práva vyhrazena.",
       coverage: "Působíme po celé ČR i v Evropě",
-      createdBy: "Vytvořeno",
+      createdBy: "Web vytvořil",
     },
   },
 
@@ -550,7 +550,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       privacy: "Privacy policy",
       rights: "All rights reserved.",
       coverage: "Operating across Czechia & Europe",
-      createdBy: "Created by",
+      createdBy: "Website by",
     },
   },
 
@@ -736,7 +736,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       privacy: "Захист персональних даних",
       rights: "Усі права захищено.",
       coverage: "Працюємо по всій Чехії та Європі",
-      createdBy: "Створено",
+      createdBy: "Сайт створив",
     },
   },
 
@@ -922,7 +922,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       privacy: "Защита персональных данных",
       rights: "Все права защищены.",
       coverage: "Работаем по всей Чехии и Европе",
-      createdBy: "Создано",
+      createdBy: "Сайт создал",
     },
   },
 };
